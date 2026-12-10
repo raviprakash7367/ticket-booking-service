@@ -4,7 +4,7 @@ A seat-booking backend that **never double-books**, even when thousands of users
 
 Built with **Java 21 · Spring Boot 3.5 · PostgreSQL · JUnit 5 · k6**.
 
-[![CI](https://github.com/<your-username>/ticket-booking-service/actions/workflows/ci.yml/badge.svg)](../../actions/workflows/ci.yml)
+[![CI](https://github.com/raviprakash7367/ticket-booking-service/actions/workflows/ci.yml/badge.svg)](../../actions/workflows/ci.yml)
 
 ---
 

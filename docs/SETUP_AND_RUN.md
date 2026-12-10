@@ -48,7 +48,7 @@ Check: `java -version` should print `21.x`.
 ## 2. Get the code
 
 ```bash
-git clone https://github.com/<your-username>/ticket-booking-service.git
+git clone https://github.com/raviprakash7367/ticket-booking-service.git
 cd ticket-booking-service
 ```
 
@@ -245,8 +245,8 @@ git init
 git add .
 git commit -m "Concurrent ticket booking service"
 git branch -M main
-git remote add origin https://github.com/<your-username>/ticket-booking-service.git
+git remote add origin https://github.com/raviprakash7367/ticket-booking-service.git
 git push -u origin main
 ```
 
-Then replace `<your-username>` in `README.md` (CI badge) and in this file. GitHub Actions (`.github/workflows/ci.yml`) runs the tests on every push.
+Then replace `raviprakash7367` in `README.md` (CI badge) and in this file. GitHub Actions (`.github/workflows/ci.yml`) runs the tests on every push.
