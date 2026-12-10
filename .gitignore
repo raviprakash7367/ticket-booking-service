@@ -1,0 +1,38 @@
+# Build output
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.class
+*.jar
+!**/src/main/**/*.jar
+*.war
+*.log
+hs_err_pid*
+
+# IDEs
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+.apt_generated/
+.sts4-cache/
+nbproject/
+bin/
+out/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local config / secrets
+.env
+.env.*
+application-local.yml
+application-local.properties
+
+# k6 ad-hoc output (curated results in load-test/results are committed)
+load-test/results/*.tmp.json

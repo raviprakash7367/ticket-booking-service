@@ -1,0 +1,21 @@
+# Tests run against in-memory H2 in PostgreSQL compatibility mode - no external services needed.
+spring:
+  datasource:
+    url: jdbc:h2:mem:booking;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DEFAULT_NULL_ORDERING=HIGH;DB_CLOSE_DELAY=-1;LOCK_TIMEOUT=10000
+    username: sa
+    password: ""
+    hikari:
+      maximum-pool-size: 40
+  jpa:
+    hibernate:
+      ddl-auto: none
+
+booking:
+  seed-demo-data: false
+  scheduling-enabled: false
+
+logging:
+  level:
+    com.ticketbooking: WARN
+    # expected constraint violations from deliberate race tests
+    org.hibernate.engine.jdbc.spi.SqlExceptionHelper: OFF

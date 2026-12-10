@@ -1,0 +1,190 @@
+{
+  "metrics": {
+    "http_req_connecting": {
+      "avg": 0.21244231131197913,
+      "med": 0,
+      "p(90)": 0,
+      "p(95)": 0,
+      "p(99)": 0.04793160999999964,
+      "max": 242.495726
+    },
+    "http_req_tls_handshaking": {
+      "max": 0,
+      "avg": 0,
+      "med": 0,
+      "p(90)": 0,
+      "p(95)": 0,
+      "p(99)": 0
+    },
+    "iteration_duration": {
+      "avg": 91.55180642155801,
+      "med": 85.366456,
+      "p(90)": 146.246853,
+      "p(95)": 176.57747750000001,
+      "p(99)": 250.27431660000013,
+      "max": 711.326615
+    },
+    "holds_lost": {
+      "count": 163275,
+      "rate": 5416.3204744286
+    },
+    "idempotent_replays": {
+      "count": 62,
+      "rate": 2.0567255820828247
+    },
+    "http_req_receiving": {
+      "p(95)": 0.266576149999999,
+      "p(99)": 1.6371956699999932,
+      "max": 169.651184,
+      "avg": 0.15873724243889428,
+      "med": 0.0182765,
+      "p(90)": 0.15081389999999995
+    },
+    "http_req_failed": {
+      "fails": 163402,
+      "passes": 0,
+      "value": 0
+    },
+    "http_req_waiting": {
+      "p(95)": 173.80199464999978,
+      "p(99)": 244.60254933999997,
+      "max": 637.950465,
+      "avg": 90.52887256745265,
+      "med": 84.86758499999999,
+      "p(90)": 144.3017377
+    },
+    "http_req_sending": {
+      "max": 142.954067,
+      "avg": 0.06721562754433871,
+      "med": 0.005426,
+      "p(90)": 0.015183799999999989,
+      "p(95)": 0.04563694999999998,
+      "p(99)": 0.3255024199999967
+    },
+    "data_sent": {
+      "count": 29006011,
+      "rate": 962216.2073850938
+    },
+    "data_received": {
+      "count": 49551692,
+      "rate": 1643777.9447078847
+    },
+    "iterations": {
+      "count": 163306,
+      "rate": 5417.348837219642
+    },
+    "double_booked_seats": {
+      "count": 0,
+      "rate": 0,
+      "thresholds": {
+        "count==0": false
+      }
+    },
+    "vus": {
+      "value": 500,
+      "min": 500,
+      "max": 500
+    },
+    "vus_max": {
+      "value": 500,
+      "min": 500,
+      "max": 500
+    },
+    "checks": {
+      "passes": 65,
+      "fails": 0,
+      "thresholds": {
+        "rate==1.0": false
+      },
+      "value": 1
+    },
+    "http_req_duration{expected_response:true}": {
+      "avg": 90.75482543743615,
+      "med": 85.004651,
+      "p(90)": 144.9236611,
+      "p(95)": 174.54673179999998,
+      "p(99)": 246.52897996,
+      "max": 638.076771
+    },
+    "unexpected_responses": {
+      "count": 0,
+      "rate": 0,
+      "thresholds": {
+        "count==0": false
+      }
+    },
+    "http_reqs": {
+      "count": 163402,
+      "rate": 5420.533444572544
+    },
+    "http_req_duration": {
+      "p(99)": 246.52897996,
+      "max": 638.076771,
+      "avg": 90.75482543743615,
+      "med": 85.004651,
+      "p(90)": 144.9236611,
+      "p(95)": 174.54673179999998
+    },
+    "http_req_blocked": {
+      "avg": 0.22554077863183294,
+      "med": 0.001359,
+      "p(90)": 0.002356,
+      "p(95)": 0.003096,
+      "p(99)": 0.1071279799999972,
+      "max": 242.555442
+    },
+    "holds_won": {
+      "count": 31,
+      "rate": 1.0283627910414124
+    },
+    "bookings_confirmed": {
+      "count": 31,
+      "rate": 1.0283627910414124
+    }
+  },
+  "root_group": {
+    "name": "",
+    "path": "",
+    "id": "d41d8cd98f00b204e9800998ecf8427e",
+    "groups": {
+      "teardown": {
+        "name": "teardown",
+        "path": "::teardown",
+        "id": "a8a9942382e8ffe2e56ef29e664b8229",
+        "groups": {},
+        "checks": {
+          "zero double bookings": {
+            "name": "zero double bookings",
+            "path": "::teardown::zero double bookings",
+            "id": "c67d787f1645020bbf9ce492d86612d5",
+            "passes": 1,
+            "fails": 0
+          },
+          "one booking per booked seat": {
+            "name": "one booking per booked seat",
+            "path": "::teardown::one booking per booked seat",
+            "id": "b7b200000a6998d5afcd5d01d231f361",
+            "passes": 1,
+            "fails": 0
+          },
+          "at most one booking per contended seat": {
+            "fails": 0,
+            "name": "at most one booking per contended seat",
+            "path": "::teardown::at most one booking per contended seat",
+            "id": "4f2877c99716d660f539ce04e477d81a",
+            "passes": 1
+          }
+        }
+      }
+    },
+    "checks": {
+      "retry replays same booking": {
+        "name": "retry replays same booking",
+        "path": "::retry replays same booking",
+        "id": "6687e0b2170b511abb85aed89f4694f6",
+        "passes": 62,
+        "fails": 0
+      }
+    }
+  }
+}
